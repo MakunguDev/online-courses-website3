@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "title": "Cyber Security",
+        "image": "cybersecurity.jpeg",
+        "description": "Security Fundamentals, Risk Assessment and Risk Mitigation",
+        "duration": "9 Months",
+        "mode": "Instructor-led",
+        "outline": [
+            "Security Fundamentals",
+            "Risk Assessment",
+            "Encryption Techniques",
+            "Network Security",
+            "Ethical Hacking"
+        ],
+        "prerequisites": "Basic networking knowledge recommended"
+    },
+    {
+        "id": 2,
+        "title": "Software Development",
+        "image": "Software Development.png",
+        "description": "Programming, system analysis, database design and SDLC",
+        "duration": "3 Months",
+        "mode": "Self-paced",
+        "outline": [
+            "Programming Fundamentals",
+            "System Analysis",
+            "Database Design",
+            "SDLC Methodologies",
+            "Version Control"
+        ],
+        "prerequisites": "No prior experience required"
+    },
+    {
+        "id": 3,
+        "title": "Database Systems",
+        "image": "Database systems.jpeg",
+        "description": "Data Integrity, Data Modeling, Concurrency Modeling and SQL",
+        "duration": "6 Months",
+        "mode": "Instructor-led",
+        "outline": [
+            "Data Modeling",
+            "SQL Programming",
+            "Database Administration",
+            "NoSQL Databases",
+            "Data Warehousing"
+        ],
+        "prerequisites": "Basic computer skills required"
+    }
+]

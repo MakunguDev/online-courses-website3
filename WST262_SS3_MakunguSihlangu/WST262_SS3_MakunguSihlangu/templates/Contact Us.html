@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - NEXTGEN IT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="bg-primary text-white py-5">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="/">NEXTGEN IT</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/about">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/courses">Courses Offered</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="/contact">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="container text-center">
+            <h1 class="display-4 fade-in-section">Get In Touch With Us</h1>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-md-6 mb-4 fade-in-section">
+                <div class="contact-info card h-100">
+                    <div class="card-body">
+                        <h2 class="card-title">Contact Information</h2>
+                        <p><i class="fas fa-phone me-2"></i> <strong>Phone:</strong> 081 441 3254</p>
+                        <p><i class="fas fa-envelope me-2"></i> <strong>Email:</strong> NEXTGENIT09@gmail.com</p>
+                        <p><i class="fas fa-map-marker-alt me-2"></i> <strong>Address:</strong> Pretoria Williams St.</p>
+                        <div class="map-container mt-4">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3593.210320564719!2d28.2294155150197!3d-25.74775098363679!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e95619a4e5b3f0f%3A0x1e3e0b1b3b3b3b3b!2sWilliams%20St%2C%20Pretoria!5e0!3m2!1sen!2sza!4v1620000000000!5m2!1sen!2sza" 
+                                    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 fade-in-section">
+                <form id="contactForm" class="card h-100" novalidate>
+                    <div class="card-body">
+                        <h2 class="card-title mb-4">Send Us a Message</h2>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">First Name:</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+                            <div class="invalid-feedback">Please enter your first name.</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="surname" class="form-label">Last Name:</label>
+                            <input type="text" class="form-control" id="surname" name="surname" required>
+                            <div class="invalid-feedback">Please enter your last name.</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email:</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                            <div class="invalid-feedback">Please enter a valid email address.</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="course" class="form-label">Course Interest:</label>
+                            <select class="form-select" name="course" id="course" required>
+                                <option value="" disabled selected>Select a course</option>
+                                <option value="Cyber Security">Cyber Security</option>
+                                <option value="Software Development">Software Development</option>
+                                <option value="Database Systems">Database Systems</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <div class="invalid-feedback">Please select a course.</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Your Message:</label>
+                            <textarea class="form-control" name="message" id="message" rows="6" required></textarea>
+                            <div class="invalid-feedback">Please enter your message.</div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 py-2">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal for success message -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Message Sent</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    Thank you for contacting us! We'll get back to you soon.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="social-icons d-flex justify-content-center gap-3 mb-3">
+                <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+                    <img src="../images/facebook.png" alt="Facebook" class="img-fluid" width="32">
+                </a>
+                <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+                    <img src="../images/instagram.png" alt="Instagram" class="img-fluid" width="32">
+                </a>
+                <a href="https://www.twitter.com" target="_blank" aria-label="Twitter">
+                    <img src="../images/twitter.png" alt="Twitter" class="img-fluid" width="32">
+                </a>
+                <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn">
+                    <img src="../images/linkedin.png" alt="LinkedIn" class="img-fluid" width="32">
+                </a>
+            </div>
+            <p class="text-center mb-0">&copy; 2025 NEXTGEN IT. All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>
